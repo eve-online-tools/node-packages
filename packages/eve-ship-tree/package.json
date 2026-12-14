@@ -53,7 +53,7 @@
   ],
   "dependencies": {
     "@eve-online-tools/eve-resfile": "workspace:*",
-    "@fontsource/saira-semi-condensed": "^5.3.0"
+    "@fontsource/saira-semi-condensed": "^5.3.1"
   },
   "peerDependencies": {
     "@eve-online-tools/eve-sde": "^1.0.0",
